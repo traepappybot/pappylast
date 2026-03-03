@@ -1,0 +1,9 @@
+{
+  "name": "pappy-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "bash ./start.sh",
+    "build": "echo monorepo build handled by start.sh"
+  }
+}
